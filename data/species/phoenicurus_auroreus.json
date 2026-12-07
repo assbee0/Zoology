@@ -40,6 +40,12 @@
             "location": "千鳥ヶ淵公園",
             "isWild": true,
             "description": ""
+        },
+        {
+            "id": "phoenicurus_auroreus_202612061340",
+            "location": "東京都多摩市連光寺",
+            "isWild": true,
+            "description": ""
         }
     ]
 }
