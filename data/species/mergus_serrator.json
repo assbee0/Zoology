@@ -1,0 +1,15 @@
+{
+    "id": "mergus_serrator",
+    "class": "aves",
+    "order": "anseriformes",
+    "name-jp": "ウミアイサ",
+    "name-cn": "红胸秋沙鸭",
+    "photos": [
+        {
+            "id": "mergus_serrator_202612121335",
+            "location": "葛西臨海公園",
+            "isWild": true,
+            "description": ""
+        }
+    ]
+}

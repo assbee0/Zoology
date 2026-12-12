@@ -41,6 +41,14 @@
               "type": "species",
               "icon": "/icon/カンムリカイツブリ.jpg",
               "hasWild": true
+            },
+            {
+              "name": "podiceps nigricollis",
+              "name-jp": "ハジロカイツブリ",
+              "name-cn": "黑颈䴙䴘",
+              "type": "species",
+              "icon": "/icon/ハジロカイツブリ.jpg",
+              "hasWild": true
             }
           ]
         }

@@ -34,6 +34,12 @@
             "location": "三宅島阿古",
             "isWild": true,
             "description": ""
+        },
+        {
+            "id": "hypsipetes_amaurotis_202612121420",
+            "location": "葛西臨海公園",
+            "isWild": true,
+            "description": ""
         }
     ]
 }

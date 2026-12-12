@@ -46,6 +46,12 @@
             "location": "東京港野鳥公園",
             "isWild": true,
             "description": ""
+        },
+        {
+            "id": "ardea_cinerea_202612121524",
+            "location": "葛西臨海公園",
+            "isWild": true,
+            "description": ""
         }
     ]
 }

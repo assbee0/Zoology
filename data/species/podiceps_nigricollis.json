@@ -1,0 +1,15 @@
+{
+    "id": "podiceps_nigricollis",
+    "class": "aves",
+    "order": "podicipediformes",
+    "name-jp": "ハジロカイツブリ",
+    "name-cn": "黑颈䴙䴘",
+    "photos": [
+        {
+            "id": "podiceps_nigricollis_202612121437",
+            "location": "葛西臨海公園",
+            "isWild": true,
+            "description": ""
+        }
+    ]
+}

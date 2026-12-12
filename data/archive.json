@@ -6,8 +6,8 @@
         "wildFamilies": 51,
         "genera": 366,
         "wildGenera": 95,
-        "species": 521,
-        "wildSpecies": 126
+        "species": 523,
+        "wildSpecies": 128
     },
     "classes": [
         {
@@ -18,8 +18,8 @@
             "wildFamilies": 43,
             "genera": 219,
             "wildGenera": 83,
-            "species": 321,
-            "wildSpecies": 112
+            "species": 323,
+            "wildSpecies": 114
         },
         {
             "name": "MAMMALIA",

@@ -181,6 +181,14 @@
                       "type": "species",
                       "icon": "/icon/カワアイサ.jpg",
                       "hasWild": true
+                    },
+                    {
+                      "name": "mergus serrator",
+                      "name-jp": "ウミアイサ",
+                      "name-cn": "红胸秋沙鸭",
+                      "type": "species",
+                      "icon": "/icon/ウミアイサ.jpg",
+                      "hasWild": true
                     }
                   ]
                 }

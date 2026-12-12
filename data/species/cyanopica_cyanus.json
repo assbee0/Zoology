@@ -22,6 +22,12 @@
             "location": "北京动物园",
             "isWild": true,
             "description": ""
+        },
+        {
+            "id": "cyanopica_cyanus_202612121427",
+            "location": "葛西臨海公園",
+            "isWild": true,
+            "description": ""
         }
     ]
 }
